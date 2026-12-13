@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <title>Daniel Luns | Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">Daniel Luns</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navMenu" aria-controls="navMenu"
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<header id="home" class="hero d-flex align-items-center">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-md-7 text-center text-md-start">
+        <p class="hero-small">Hello, I'm</p>
+        <h1 class="display-3 fw-bold">Daniel Luns</h1>
+        <p class="lead">Computing Student</p>
+        <p>I build web and desktop apps with JavaScript, Java, Python and C++.</p>
+        <button type="button" class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#contactModal">Contact Me</button>
+        <a href="#projects" class="btn btn-warning btn-lg">View My Projects</a>
+      </div>
+
+      <div class="photo-wrap">
+        <img src="images/1709078001775.jpg" alt="Photo of Daniel Luns" class="img-fluid rounded-circle hero-photo">
+      </div>
+
+    </div>
+  </div>
+</header>
+<main>
+
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <p>
+            I'm a computing student who enjoys turning ideas into working software. Over the course of my
+            education, I've worked with a variety of programming languages and tools, and have gained experience across the whole stack of development, and I enjoy facing new challenges as they come.
+            My greatest strengths are problem solving and learning new skills quickly, and I enjoy working alongside a team to achieve a shared goal.
+          </p>
+          <p>
+            I like projects where I can see the result quickly, and I care about
+            making things easy to use. I'm looking for a work placement where I can
+            learn from the team and work on real world impactful projects. I completed an internship at an educational company EDTips
+            where we worked on a registration workflow to be integrated into the registration of their moodle site, this was quite a fun challenge
+            and we managed to get everything up and running before the launch-date.
+          </p>
+        </div>
+        <div class="col-lg-4">
+          <div class="card shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 card-title">Quick Facts</h3>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item"><strong>Location:</strong> Dublin, Ireland</li>
+                <li class="list-group-item"><strong>Languages:</strong> JS, Java, Python, C++, SQL, C#</li>
+                <li class="list-group-item"><strong>Looking for:</strong> Work placement</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+
+      <div class="accordion" id="eduAccordion">
+
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#year2" aria-expanded="true" aria-controls="year2">
+              Year 3 Modules
+            </button>
+          </h3>
+          <div id="year2" class="accordion-collapse collapse show" data-bs-parent="#eduAccordion">
+            <div class="accordion-body">
+              <div class="table-responsive">
+                <table class="table table-striped">
+                  <thead>
+                    <tr><th>Module</th><th>Grade</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Operating Systems</td><td>B</td></tr>
+                    <tr><td>Big Data Technologies</td><td>B</td></tr>
+                    <tr><td>Web Development</td><td>C</td></tr>
+                    <tr><td>Sustainable Data Structures and Algorithms</td><td>C</td></tr>
+                    <tr><td>Digital Transformation</td><td>A</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+<section id="projects" class="py-5">
+  <div class="container">
+    <h2 class="section-title">Projects</h2>
+    <p>Pick a category to filter my projects.</p>
+    <div id="projectCarousel" class="carousel slide mb-5" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-indicators" id="carouselDots"></div>
+      <div class="carousel-inner" id="carouselSlides"></div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous project</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next project</span>
+      </button>
+    </div>
+    <div class="mb-4">
+      <button type="button" class="btn btn-outline-dark btn-sm filter-btn active" data-filter="all">All</button>
+      <button type="button" class="btn btn-outline-dark btn-sm filter-btn" data-filter="web">Web</button>
+      <button type="button" class="btn btn-outline-dark btn-sm filter-btn" data-filter="cpp">C++</button>
+      <button type="button" class="btn btn-outline-dark btn-sm filter-btn" data-filter="data">Data</button>
+    </div>
+
+    <div id="projectList" class="row g-4">
+    </div>
+  </div>
+</section>    
+  <section id="experience" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title">Work Placement &amp; Experience</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 card-title">Software Development intern</h3>
+              <h4 class="h6 card-subtitle mb-2 text-muted">EDTips, Feb 2026 - Sep 2026</h4>
+              <ul>
+                <li>During the course of the internship, I gained alot of valuable experience, the team of interns worked accross a range of tasks
+                  from writing educational content to be shown to students learning software, as well as working on the integration of a registration platform
+                  from their end rather than having to rely on moodles, security had to be tight knit because it schools accross the whole country.
+                </li>
+                <li>I learned a lot, firstly writing educational content is tough and i have taken it for granted my whole life, secondly the real work
+                  that goes into developing and integrating a functioning service, and lastly how important the security of the user is regardless of the size of the company, and how to implement it properly.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="row g-5">
+
+        <div class="col-md-6">
+          <h3 class="h5 mb-3">Programming</h3>
+
+          <p class="mb-1">JavaScript</p>
+          <div class="progress mb-3">
+            <div class="progress-bar skill-bar" style="width: 80%">80%</div>
+          </div>
+
+          <p class="mb-1">Java</p>
+          <div class="progress mb-3">
+            <div class="progress-bar skill-bar" style="width: 75%">75%</div>
+          </div>
+
+          <p class="mb-1">Python</p>
+          <div class="progress mb-3">
+            <div class="progress-bar skill-bar" style="width: 75%">75%</div>
+          </div>
+
+          <p class="mb-1">C++</p>
+          <div class="progress mb-3">
+            <div class="progress-bar skill-bar" style="width: 65%">65%</div>
+          </div>
+        </div>
+      </div>
+        <div class="col-md-6">
+          <h3 class="h5 mb-3">Tools &amp; Other</h3>
+          <span class="badge text-bg-primary">HTML</span>
+          <span class="badge text-bg-primary">CSS</span>
+          <span class="badge text-bg-primary">Bootstrap</span>
+          <span class="badge text-bg-primary">Git &amp; GitHub</span>
+          <span class="badge text-bg-primary">Linux / Bash</span>
+          <span class="badge text-bg-primary">Tableau</span>
+          <span class="badge text-bg-primary">Playwright</span>
+
+          <h3 class="h5 mt-4 mb-3">Soft Skills</h3>
+          <span class="badge text-bg-secondary">Problem solving</span>
+          <span class="badge text-bg-secondary">Teamwork</span>
+          <span class="badge text-bg-secondary">Communication</span>
+          <span class="badge text-bg-secondary">Dependable</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="row g-5">
+
+      <div class="col-md-5">
+        <p>Get in touch if you want to talk about a project or a placement.</p>
+        <ul class="list-unstyled">
+          <li class="mb-2"><strong>Email:</strong> <a href="mailto:daniel@mail.com">daniel@mail.com</a></li>
+          <li class="mb-2"><strong>Location:</strong> Dublin, Ireland</li>
+          <li class="mb-2"><strong>GitHub:</strong> <a href="https://github.com/DanielLuns" target="_blank">https://github.com/DanielLuns</a></li>
+          <li class="mb-2"><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/daniel-luns" target="_blank">linkedin.com/in/daniel-luns</a></li>
+        </ul>
+      </div>
+
+      <div class="col-md-7">
+        <form id="contactForm" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name">
+            <div class="invalid-feedback">Please enter your name.</div>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email">
+            <div class="invalid-feedback">Please enter a valid email.</div>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4"></textarea>
+            <div class="invalid-feedback">Message must be at least 10 characters.</div>
+          </div>
+          <button type="submit" class="btn btn-dark">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="hobbies" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title">Hobbies &amp; Interests</h2>
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm"><div class="card-body">
+          <h3 class="h5">Gaming</h3>
+          <p class="mb-0 small">I have a real love for real time strategy games, which allow me to hone my skills of quick thinking and adaptability, which are challenges
+            encountered everyday as a developer.
+          </p>
+        </div></div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm"><div class="card-body">
+          <h3 class="h5">Coding</h3>
+          <p class="mb-0 small">I enjoy working on side projects and trying out new technologies to expand my skill set.</p>
+        </div></div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm"><div class="card-body">
+          <h3 class="h5">Boxing</h3>
+          <p class="mb-0 small">In my downtime, I enjoy boxing for fitness and to wind down after a long day of coding.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="bg-dark text-white text-center py-3">
+  <small>&copy; 2026 Daniel Luns</small>
+</footer>
+
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5" id="contactModalLabel">Contact Information</h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Daniel Luns</strong></p>
+        <p class="mb-1">Email: <a href="mailto:daniel@example.com">daniel@example.com</a></p>
+        <p class="mb-1">GitHub: <a href="https://github.com/DanielLuns" target="_blank">github.com/DanielLuns</a></p>
+        <p class="mb-0">LinkedIn: <a href="https://www.linkedin.com/in/daniel-luns" target="_blank">linkedin.com/in/daniel-luns</a></p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 start-0 p-3">
+  <div id="formToast" class="toast" role="status" aria-live="polite" aria-atomic="true">
+    <div class="toast-header">
+      <strong class="me-auto">Message</strong>
+      <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+    <div class="toast-body">Opening your email app so you can send the message.</div>
+  </div>
+</div>
+<div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 class="modal-title fs-5" id="projectModalTitle"></h2>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p id="projectModalDesc"></p>
+        <p class="small text-muted mb-0" id="projectModalTech"></p>
+      </div>
+      <div class="modal-footer">
+        <a id="projectModalLink" href="#" target="_blank" class="btn btn-warning d-none">View project</a>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
